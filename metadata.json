@@ -1,0 +1,6 @@
+{
+  "name": "MedReturn AI",
+  "description": "Pharmaceutical returns, expiry prediction, Arrhenius stability simulation, and reverse-logistics intelligence platform with interactive 3D facility and molecular visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
